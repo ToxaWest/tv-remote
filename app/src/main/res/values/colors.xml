@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg">#FFF3F3F6</color>
+    <color name="sheet">#FFFFFFFF</color>
+    <color name="card">#FFFFFFFF</color>
+    <color name="card_strong">#FFECECF0</color>
+    <color name="ripple">#1F000000</color>
+    <color name="text_primary">#E6000000</color>
+    <color name="text_secondary">#8C000000</color>
+    <color name="accent">@android:color/system_accent1_600</color>
+    <color name="power">#FFF2463C</color>
+    <color name="power_bg">#1FF2463C</color>
+    <color name="error">#FFE5372D</color>
+    <color name="launcher_bg">#FF1F1F22</color>
+</resources>

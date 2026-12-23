@@ -1,0 +1,25 @@
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Build output (APKs come from GitHub releases)
+dist/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+
+# OS files and signing material
+.DS_Store
+Thumbs.db
+*.keystore
+*.jks
+key.properties

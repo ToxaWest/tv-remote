@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">TV Remote</string>
+    <string name="tile_label">TV</string>
+    <string name="tile_subtitle">Remote</string>
+    <string name="dpad">Navigation pad</string>
+    <string name="change_tv">Change TV</string>
+    <string name="power">Power</string>
+    <string name="back">Back</string>
+    <string name="home">Home</string>
+    <string name="keyboard">Keyboard</string>
+    <string name="volume">Volume</string>
+    <string name="volume_level">Volume %1$d</string>
+    <string name="muted">Muted</string>
+    <string name="mute">Mute</string>
+    <string name="volume_up">Volume up</string>
+    <string name="volume_down">Volume down</string>
+    <string name="rewind">Rewind</string>
+    <string name="play_pause">Play or pause</string>
+    <string name="forward">Fast forward</string>
+    <string name="type_hint">Type on TV</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_unreachable">Can’t reach the TV. Is it on the same Wi‑Fi?</string>
+    <string name="state_off">TV is off</string>
+
+    <string name="pair_title">Connect to TV</string>
+    <string name="pair_subtitle">Your phone and TV need to be on the same Wi‑Fi network.</string>
+    <string name="pair_searching">Looking for TVs…</string>
+    <string name="pair_manual">Enter IP address</string>
+    <string name="pair_ip_hint">e.g. 192.168.1.50</string>
+    <string name="pair_connect">Connect</string>
+    <string name="pair_cancel">Cancel</string>
+    <string name="pair_starting">Connecting to %1$s…</string>
+    <string name="pair_code_prompt">Enter the code shown on %1$s</string>
+    <string name="pair_wrong_code">Wrong code. Check the TV and try again.</string>
+    <string name="pair_new_code">Wrong code. The TV is showing a new one.</string>
+    <string name="pair_failed">Couldn’t connect to %1$s.</string>
+    <string name="pair_again">The TV no longer recognises this phone. Pair again.</string>
+</resources>

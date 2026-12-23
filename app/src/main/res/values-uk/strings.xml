@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">ТВ Пульт</string>
+    <string name="tile_label">ТВ</string>
+    <string name="tile_subtitle">Пульт</string>
+    <string name="dpad">Панель навігації</string>
+    <string name="change_tv">Змінити телевізор</string>
+    <string name="power">Живлення</string>
+    <string name="back">Назад</string>
+    <string name="home">Додому</string>
+    <string name="keyboard">Клавіатура</string>
+    <string name="volume">Гучність</string>
+    <string name="volume_level">Гучність %1$d</string>
+    <string name="muted">Без звуку</string>
+    <string name="mute">Вимкнути звук</string>
+    <string name="volume_up">Гучніше</string>
+    <string name="volume_down">Тихіше</string>
+    <string name="rewind">Назад</string>
+    <string name="play_pause">Відтворення / пауза</string>
+    <string name="forward">Вперед</string>
+    <string name="type_hint">Текст на ТВ</string>
+    <string name="state_connecting">Підключення…</string>
+    <string name="state_unreachable">Телевізор недоступний. Він у тій самій Wi‑Fi?</string>
+    <string name="state_off">Телевізор вимкнено</string>
+
+    <string name="pair_title">Підключення до ТВ</string>
+    <string name="pair_subtitle">Телефон і телевізор мають бути в одній Wi‑Fi мережі.</string>
+    <string name="pair_searching">Пошук телевізорів…</string>
+    <string name="pair_manual">Ввести IP-адресу</string>
+    <string name="pair_ip_hint">напр. 192.168.1.50</string>
+    <string name="pair_connect">Підключити</string>
+    <string name="pair_cancel">Скасувати</string>
+    <string name="pair_starting">Підключення до %1$s…</string>
+    <string name="pair_code_prompt">Введіть код з екрана %1$s</string>
+    <string name="pair_wrong_code">Невірний код. Перевірте телевізор і спробуйте ще раз.</string>
+    <string name="pair_new_code">Невірний код. На телевізорі вже новий.</string>
+    <string name="pair_failed">Не вдалося підключитися до %1$s.</string>
+    <string name="pair_again">Телевізор більше не впізнає цей телефон. Підключіть заново.</string>
+</resources>
