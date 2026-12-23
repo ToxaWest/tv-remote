@@ -59,7 +59,9 @@ final class Discovery {
                 String host = pickHost(s.getHostAddresses());
                 if (host != null) {
                     String name = s.getServiceName();
-                    main.post(() -> listener.onFound(name, host));
+                    main.post(() -> {
+                        if (discovery != null) listener.onFound(name, host);
+                    });
                 }
             }
         };

@@ -270,7 +270,9 @@ public final class RemoteActivity extends Activity implements RemoteSession.List
         int common = 0;
         int max = Math.min(sent.length(), now.length());
         while (common < max && sent.charAt(common) == now.charAt(common)) common++;
-        for (int i = sent.length(); i > common; i--) session.key(DEL, RemoteSession.SHORT);
+        // An emoji is two chars but one DEL on the TV, and must not be cut in half.
+        if (common > 0 && Character.isHighSurrogate(now.charAt(common - 1))) common--;
+        for (int i = sent.codePointCount(common, sent.length()); i > 0; i--) session.key(DEL, RemoteSession.SHORT);
         if (now.length() > common) session.insert(now.substring(common), now.length());
         sent = now;
     }

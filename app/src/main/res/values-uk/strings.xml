@@ -14,9 +14,9 @@
     <string name="mute">Вимкнути звук</string>
     <string name="volume_up">Гучніше</string>
     <string name="volume_down">Тихіше</string>
-    <string name="rewind">Назад</string>
+    <string name="rewind">Перемотати назад</string>
     <string name="play_pause">Відтворення / пауза</string>
-    <string name="forward">Вперед</string>
+    <string name="forward">Перемотати вперед</string>
     <string name="type_hint">Текст на ТВ</string>
     <string name="state_connecting">Підключення…</string>
     <string name="state_unreachable">Телевізор недоступний. Він у тій самій Wi‑Fi?</string>

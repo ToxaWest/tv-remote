@@ -100,6 +100,7 @@ public final class PairActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        attempt++; // whatever is still running must not touch this screen or start a new pairing
         closePairing();
         worker.shutdown();
         super.onDestroy();
@@ -165,8 +166,9 @@ public final class PairActivity extends Activity {
             try {
                 Pairing p = Pairing.start(host, client);
                 runOnUiThread(() -> {
-                    if (my != attempt || isDestroyed()) {
-                        p.close();
+                    if (my != attempt) {
+                        // Cancelled meanwhile. Closing TLS writes data: never on the main thread.
+                        new Thread(p::close).start();
                         return;
                     }
                     pairing = p;

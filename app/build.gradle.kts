@@ -10,8 +10,8 @@ android {
         applicationId = "ua.west.tvremote"
         minSdk = 36
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.5"
+        versionCode = 7
+        versionName = "1.6"
     }
 
     // CI passes the key through SIGNING_* env vars. Without them a local build signs with
