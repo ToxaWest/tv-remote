@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7
+
+- Works on Android 14 and newer. Before, Android 16 was needed.
+
 ## 1.6
 
 First public release.

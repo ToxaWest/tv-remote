@@ -8,10 +8,10 @@ android {
 
     defaultConfig {
         applicationId = "ua.west.tvremote"
-        minSdk = 36
+        minSdk = 34
         targetSdk = 36
-        versionCode = 7
-        versionName = "1.6"
+        versionCode = 8
+        versionName = "1.7"
     }
 
     // CI passes the key through SIGNING_* env vars. Without them a local build signs with

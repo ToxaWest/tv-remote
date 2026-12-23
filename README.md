@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ToxaWest/tv-remote/releases/latest"><img src="https://img.shields.io/github/v/release/ToxaWest/tv-remote?label=release" alt="Latest release"></a>
   <a href="https://github.com/ToxaWest/tv-remote/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/ToxaWest/tv-remote/build.yml?branch=main" alt="Build"></a>
-  <img src="https://img.shields.io/badge/Android-16%2B-3ddc84?logo=android&logoColor=white" alt="Android 16 or newer">
+  <img src="https://img.shields.io/badge/Android-14%2B-3ddc84?logo=android&logoColor=white" alt="Android 14 or newer">
 </p>
 <p align="center"><a href="https://github.com/ToxaWest/tv-remote/releases/latest/download/tv-remote.apk"><b>⬇ Download the APK</b></a></p>
 
@@ -28,7 +28,7 @@
 2. Open Quick Settings, tap **Edit**, and drag the **TV** tile into place.
 3. Tap the tile, choose your TV, and type the code it shows.
 
-You need Android 16 or newer, and the phone and the TV on the same network. Made for a Mi TV 4S (Android TV 9), should work with any TV or box that has Android TV Remote Service.
+You need Android 14 or newer, and the phone and the TV on the same network. Made for a Mi TV 4S (Android TV 9), should work with any TV or box that has Android TV Remote Service.
 
 There is no launcher icon: the app opens from the tile. To pair another TV, tap the TV name at the top.
 

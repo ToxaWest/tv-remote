@@ -49,6 +49,7 @@ public final class RemoteActivity extends Activity implements RemoteSession.List
             finish();
             return;
         }
+        getWindow().setDecorFitsSystemWindows(false); // the default since Android 15
         setContentView(R.layout.activity_remote);
         Perms.requestLocalNetwork(this);
 

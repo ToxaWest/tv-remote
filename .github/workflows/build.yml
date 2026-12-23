@@ -41,7 +41,7 @@ jobs:
         run: |
           printf %s "$KEYSTORE_BASE64" | base64 --decode > "$SIGNING_KEYSTORE"
           trap 'rm -f "$SIGNING_KEYSTORE"' EXIT
-          ./gradlew --no-daemon :app:assembleRelease
+          ./gradlew --no-daemon :app:lintRelease :app:assembleRelease
           mkdir out
           cp app/build/outputs/apk/release/app-release.apk "out/$APK"
           zip -qj out/mapping.zip app/build/outputs/mapping/release/mapping.txt

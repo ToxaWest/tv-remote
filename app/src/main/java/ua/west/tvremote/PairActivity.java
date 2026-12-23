@@ -46,6 +46,7 @@ public final class PairActivity extends Activity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        getWindow().setDecorFitsSystemWindows(false); // the default since Android 15
         setContentView(R.layout.activity_pair);
         Perms.requestLocalNetwork(this);
 
