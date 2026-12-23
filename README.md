@@ -32,6 +32,8 @@ You need Android 16 or newer, and the phone and the TV on the same network. Made
 
 There is no launcher icon: the app opens from the tile. To pair another TV, tap the TV name at the top.
 
+Also for the TV: [TV Stream Link](https://github.com/ToxaWest/TV-Stream-Link) sends video links from the phone to the TV, and [JBL Remote](https://github.com/ToxaWest/jbl-ir) controls a JBL Bar Studio soundbar.
+
 ---
 
-<sub>English and Ukrainian · [Changelog](CHANGELOG.md) · [Building from source](docs/build.md)</sub>
+<sub>English and Ukrainian · [Changelog](CHANGELOG.md) · [Building from source](docs/build.md) · [GPL-3.0](LICENSE)</sub>
